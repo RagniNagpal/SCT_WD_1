@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <link href="dist1/output.css" rel="stylesheet">
+  <style>
+    
+.bg-hero {
+  background-image: url('mainlogo.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+  .bg-hero {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bg-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('mainlogo.avif');
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    filter: blur(8px); 
+    z-index: 0;
+  }
+
+  .bg-content {
+    position: relative;
+    z-index: 1;
+  }
+</style>
+
+  </style>
+</head>
+<body class="h-screen flex justify-center items-center bg-purple-100 bg-hero ">
+  <div class=" bg-content bg-blue-100 h-auto w-[550px] rounded-2xl shadow-lg p-6 flex flex-col items-center ">
+    
+    <!-- Logo -->
+    <div class="logo mb-4">
+      <img src="logo.png" alt="logo" class="h-[100px] w-[180px] object-contain">
+    </div>
+    
+    <!-- Text -->
+    <div class="text-center space-y-4">
+      <p class="text-sm px-4 text-gray-700">
+        Get some OTC Cetaphil products at our pharmacy, along with your prescriptions. Buy these products at the lowest price and have them shipped to your home for free!
+      </p>
+
+      <!-- Products -->
+      <div class="products space-y-2 text-left px-4">
+        <div><h3 class="font-semibold">Cetaphil Moisturing Cream</h3><p>3 oz - $3.99</p></div>
+        <div><h3 class="font-semibold">Cetaphil Moisturing Lotion</h3><p>4 oz - $3.99</p></div>
+        <div><h3 class="font-semibold">Cetaphil Daily Facial Cleanser</h3><p>4 oz - $3.99</p></div>
+        <div><h3 class="font-semibold">Cetaphil Gentle Skin Cleanser</h3><p>3 oz - $3.99</p></div>
+        <div><h3 class="font-semibold">Cetaphil Oil Removing Foam Wash</h3><p>8 oz - $9.99</p></div>
+        <div><h3 class="font-semibold">Cetaphil Oil Absorbing Moisturizer SPF</h3><p>30.4 oz - $12.99</p></div>
+      </div>
+
+      <p class="text-sm font-medium text-red-600">
+        For a minimum purchase of $35 OTC, it is mandatory to get the products shipped.
+      </p>
+    </div>
+
+    <!-- Button -->
+    <button onclick="showMain()" class=" btn mt-6 bg-purple-600 hover:bg-purple-700 text-white font-semibold px-6 py-2 rounded-full transition duration-300">
+      Enter Site
+    </button>
+
+  </div>
+
+  <script>
+     document.addEventListener("DOMContentLoaded", () => {
+    document.querySelector(".btn").addEventListener("click", () => {
+      window.location.href = "main.html";
+    });
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bristol Pharmacy</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="font-sans bg-gray-100 text-gray-900">
+
+  <!-- 🔷 Top Bar -->
+  <div class="bg-teal-600 text-white text-sm flex sm:flex-row justify-between items-center px-4 sm:px-6 py-2 space-y-2 sm:space-y-0 text-center sm:text-left">
+    <div>Contact Us Today! XXX-XXX-4117</div>
+    <div>
+      <span class="bg-yellow-400 text-black px-2 py-1 rounded-sm text-xs font-semibold mr-2">Get a Fast Delivery</span>
+      <i class="fab fa-facebook"></i>
+    </div>
+  </div>
+
+  <!-- 🔷 Header / Navigation -->
+  <!-- 🔷 Fixed Navbar -->
+<header class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+
+    <!-- Logo -->
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/color/96/000000/pharmacy-shop.png" alt="Pharmacy Logo" class="h-12 w-12" />
+      <h1 class="text-xl font-bold text-purple-800">
+        Bristol <span class="text-teal-500">Pharmacy</span>
+      </h1>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex space-x-6 text-sm font-semibold">
+      <a href="#home" class="hover:text-teal-600 transition">Home</a>
+      <a href="#about" class="hover:text-teal-600 transition">About Us</a>
+      <a href="#service" class="hover:text-teal-600 transition">Services</a>
+      <a href="#" class="hover:text-teal-600 transition">Resources</a>
+      <a href="#contact" class="hover:text-teal-600 transition">Contact</a>
+    </nav>
+
+    <!-- Mobile Menu Button (Optional) -->
+    <div class="md:hidden">
+      <button id="menu-btn" class="text-purple-800 focus:outline-none">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+  <!-- 🔷 Hero Section -->
+  <section id="home" class="relative bg-white ">
+    <img src="m.avif" alt="Pharmacy Background" class="w-full h-[500px] object-cover" />
+
+    <!-- Hero Left Box -->
+    <div class="absolute top-28 left-10 bg-cyan-700 text-white p-6 rounded shadow-md w-[320px] text-sm">
+      <p class="mb-2 font-semibold">
+        Get some OTC Cetaphil products at our pharmacy, along with your prescriptions...
+      </p>
+      <ul class="space-y-1">
+        <li>✔ Cetaphil Moisturizing Cream - 3 for $19.99</li>
+        <li>✔ Cetaphil Moisturizing Lotion - 4 for $19.99</li>
+        <li>✔ Cetaphil Daily Facial Cleanser - 3 for $9.99</li>
+        <li>✔ Cetaphil Gentle Skin Cleanser - 4 for $19.99</li>
+        <li>✔ Cetaphil Oil Removing Foam Wash - 3 for $9.99</li>
+        <li>✔ Cetaphil Oil Absorbing Moisturizer SPF - 3 or 4 for $19.99</li>
+      </ul>
+      <div class="mt-4">
+        <p class="text-xs">For a minimum purchase of $35 OTC...</p>
+        
+      </div>
+    </div>
+
+    <!-- Hero Right Box -->
+    <div class="absolute top-28 right-16 bg-white bg-opacity-80 p-6 w-[350px] rounded shadow-lg hidden md:block text-center mt-8">
+      <h2 class="text-purple-700 text-xl font-bold mb-2">High-Quality Products</h2>
+      <p class="text-gray-700 text-sm mb-4">at Budget-Friendly Prices</p>
+      <div class="space-y-2">
+        <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded w-full text-sm font-semibold">Learn More</button>
+        <button class="bg-cyan-500 hover:bg-cyan-600 text-white px-4 py-2 rounded w-full text-sm font-semibold">Refill Prescription</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔷 About Section -->
+  <section id="about" class="grid grid-cols-1 md:grid-cols-3 gap-6 p-10 bg-white">
+    <!-- Card 1 -->
+    <div class="bg-purple-400 shadow-lg border rounded-2xl p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
+      <i class="fas fa-user-md text-green-700 text-4xl mb-4"></i>
+      <h2 class="text-xl font-semibold text-white mb-2">Talk To Our Pharmacist</h2>
+      <p class="text-sm text-white mb-4">Schedule a consultation with our pharmacist today.</p>
+      <button class="bg-green-600 hover:bg-white hover:text-green-700 transition-all duration-300 text-white font-semibold px-4 py-2 rounded shadow">Click Here</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-purple-400 shadow-lg border rounded-2xl p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
+      <i class="fas fa-exchange-alt text-green-600 text-3xl mb-4"></i>
+      <h2 class="text-xl font-semibold text-white mb-2">Transfer Precedence</h2>
+      <p class="text-sm text-white mb-4">Transfer your prescriptions from your old pharmacy easily.</p>
+      <button class="bg-green-600 hover:bg-white hover:text-green-700 transition-all duration-300 text-white font-semibold px-4 py-2 rounded shadow">Click Here</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-purple-400 shadow-lg border rounded-2xl p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300">
+      <i class="fas fa-user-plus text-green-600 text-3xl mb-4"></i>
+      <h2 class="text-xl font-semibold text-white mb-2">New Pharmacy Customer</h2>
+      <p class="text-sm text-white mb-4">Sign up now and become a part of our pharmacy family.</p>
+      <button class="bg-green-600 hover:bg-white hover:text-green-700 transition-all duration-300 text-white font-semibold px-4 py-2 rounded shadow">Click Here</button>
+    </div>
+  </section>
+
+  <!-- 🔷 Welcome Message -->
+  <div class="page3 flex flex-col md:flex-row space-x-5 text-center h-auto mt-14 justify-center items-center px-4">
+    <h1 class="text-2xl text-blue-600 mb-4 md:mb-0 md:mr-10">
+      Welcome to<br> BRISTOL <br>PHARMACY
+    </h1>
+    <p class="text-lg text-black max-w-xl text-left mb-6">
+      Our pharmacy in Flower Mound, Texas takes pride in the satisfaction we bring each customer who patronizes our store and our services . We believe in giving you a memorable pharmacy experience, whether you come to our store or fill out our online forms. We encourage you to browse this website to learn how we can improve your life and make it more convenient.
+    </p>
+  </div>
+
+  <!-- 🔷 Services Section -->
+  <div class="page4 flex flex-col md:flex-row w-full">
+  <!-- Image -->
+  <div class="w-full md:w-1/2">
+    <img src="bgg.avif" alt="img"
+      class="w-full h-[420px] md:h-[470px] object-cover" />
+  </div>
+
+  <!-- Services -->
+  <section id="service" class="w-full md:w-1/2 bg-purple-700 text-white py-10 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-2xl font-bold text-green-400 mb-2 border-l-4 border-green-400 pl-2">SERVICES WE OFFER</h2>
+      <p class="text-base mb-8 max-w-2xl">
+        The services we offer are provided in order to help the members of our community improve their medication adherence as well as enhance their quality of life. 
+      </p>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <div class="bg-purple-600 hover:bg-purple-500 transition p-6 rounded shadow flex flex-col items-center justify-center">
+          <i class="fas fa-briefcase-medical text-3xl mb-4"></i>
+          <p class="font-semibold text-center">GENERIC PLAN</p>
+        </div>
+
+        <div class="bg-purple-600 hover:bg-purple-500 transition p-6 rounded shadow flex flex-col items-center justify-center">
+          <i class="fas fa-first-aid text-3xl mb-4"></i>
+          <p class="font-semibold text-center">SPECIAL PACKAGING</p>
+        </div>
+
+        <div class="bg-purple-600 hover:bg-purple-500 transition p-6 rounded shadow flex flex-col items-center justify-center">
+          <i class="fas fa-vials text-3xl mb-4"></i>
+          <p class="font-semibold text-center">MEDICAL SUPPLIES</p>
+        </div>
+
+        <div class="bg-green-500 hover:bg-green-600 transition p-6 rounded shadow flex flex-col items-center justify-center text-white">
+          <i class="fas fa-mortar-pestle text-3xl mb-4"></i>
+          <p class="font-semibold text-center">VIEW MORE</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+  <!-- 🔷 Mission Statement -->
+  <div class="page5 text-lg flex flex-col md:flex-row gap-5 justify-center text-center mt-12 px-4">
+    <h1 class="text-blue-600 text-2xl">Choose Health, Choose Us <br> MISSION STATEMENT</h1>
+    <p class="max-w-xl">
+      Our pharmacy strives to promote the health and overall well-being of the members of our community by giving them access to excellent , budget-friendly services and products as well as prompt assistence from competent staff members.
+      <br>
+      <button class="bg-green-600 hover:bg-white hover:text-green-700 transition-all duration-300 text-white font-semibold px-4 py-2 rounded shadow mt-5">About Us</button>
+    </p>
+  </div>
+
+  <!-- 🔷 Contact Section -->
+  <section id="contact" class="bg-gradient-to-br from-purple-800 to-teal-500 text-white py-12 px-4 md:px-12 mt-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+      <!-- Contact Left -->
+      <div class="text-center md:text-left space-y-4">
+        <h1 class="text-4xl font-bold uppercase">Contact Information</h1>
+        <p class="text-white text-lg">
+          Do you have any questions or concerns about our products or services?
+        </p>
+      </div>
+
+      <!-- Contact Right -->
+      <div class="space-y-6 text-lg text-gray-100">
+        <div class="bg-white bg-opacity-10 p-5 rounded-lg shadow-md">
+          <h2 class="font-semibold text-xl mb-1">📍 Address</h2>
+          <p>000 | Long Prairie Rd. Ste. 000</p>
+          <p>Flower Mound 0000</p>
+        </div>
+
+        <div class="bg-white bg-opacity-10 p-5 rounded-lg shadow-md">
+          <h2 class="font-semibold text-xl mb-1">📞 Contact</h2>
+          <p>Phone: XXX-XXX-4117</p>
+          <p>Fax: XXX-XXX-4118</p>
+        </div>
+
+        <div class="bg-white bg-opacity-10 p-5 rounded-lg shadow-md">
+          <h2 class="font-semibold text-xl mb-1">🕒 Hours of Operation</h2>
+          <p>Mon - Fri: 9:00 am to 7:00 pm</p>
+        </div>
+
+        <div class="bg-white bg-opacity-10 p-5 rounded-lg shadow-md">
+          <h2 class="font-semibold text-xl mb-1">📧 Email</h2>
+          <p>briostelpharmacy@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔷 Footer -->
+    <div class="text-xl font-bold text-purple-800 flex items-center h-[100px] justify-center">
+    <img src="https://img.icons8.com/color/48/000000/pharmacy-shop.png" class="h-10 w-10 mr-2" />
+    Bristol <span class="text-teal-500">Pharmacy</span>
+  </div>
+
+
+  <!-- Footer Nav -->
+  <nav class="flex flex-wrap justify-center items-center gap-4 mb-5 text-gray-700 font-semibold text-sm sm:text-base">
+    <a href="#" class="hover:text-teal-600 transition">Home</a>
+    <a href="#" class="hover:text-teal-600 transition">About Us</a>
+    <a href="#" class="hover:text-teal-600 transition">Services</a>
+    <a href="#" class="hover:text-teal-600 transition">Resources</a>
+    <a href="#" class="hover:text-teal-600 transition">Contact</a>
+  </nav>
+
+</body>
+
+</html>
